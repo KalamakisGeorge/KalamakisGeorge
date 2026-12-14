@@ -1,8 +1,8 @@
 ### Hi there, I'm George Kalamakis 👋
 
-**Embedded Software (C/C++), Linux Systems & Network Security Engineer | Firmware, RTOS, Python, Bash & Automation**
+**Software, Embedded (C/C++) & Systems Engineer | Python Backend, Real-Time Telemetry, Cloud/Linux & Applied AI**
 
-- 🔭 Currently working as a **Communication Networks & Systems Engineer**, managing Linux/Windows servers, enterprise firewalls (FortiGate, MikroTik, OPNsense), virtualization (VMware, Proxmox VE), and network automation.
+- 🔭 Currently working as a Systems & Software Integration Engineer, building Python/Bash automation services, REST APIs, and resilient Linux/Docker infrastructure under 24/7 SLAs.
 - 🎓 **MSc Candidate in Electrical & Electronic Engineering** (University of West Attica) — Thesis on *Microfluidic Flow Control Device via Additive Manufacturing & 3D Printing*.
 - 🛠️ **Core Stack:** Linux, Bash, Python, C/C++, PowerShell, Docker, Kubernetes, Wireshark/tcpdump, Industrial & Embedded Protocols (Modbus, CAN bus, UART, SPI).
 - 📫 Reach me at: [LinkedIn](https://www.linkedin.com/in/george-kalamakis/) | georgegnr@hotmail.com
